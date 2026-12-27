@@ -1,0 +1,5 @@
+duration,src_bytes,dst_bytes,packet_count,failed_logins,syn_count,unique_dst_ports,connection_rate
+15,1800,900,60,0,12,3,4.0
+2,100,50,2500,0,2200,2,900
+8,300,200,40,0,15,120,55
+30,1500,1300,180,25,35,4,35

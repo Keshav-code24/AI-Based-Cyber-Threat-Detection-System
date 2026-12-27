@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+backend/models/*.joblib
+backend/models/metrics.json
+backend/data/detections.jsonl
+.DS_Store
+.vscode/
+.pytest_cache/
+.mypy_cache/
